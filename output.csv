@@ -1,0 +1,5 @@
+id,driver_name,city,fare,rating,fare_with_tax,rating_category
+1,Kumar,Chennai,100,4.5,110.00000000000001,Good
+2,Arun,Mumbai,200,4.0,220.00000000000003,Bad
+3,Bala,Chennai,150,4.7,165.0,Good
+4,Kumar,Mumbai,120,3.8,132.0,Bad

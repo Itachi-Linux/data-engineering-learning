@@ -1,0 +1,6 @@
+id,driver_name,city,fare,rating,fare_category
+1,Kumar,Chennai,100.0,4.5,Low
+2,Arun,Mumbai,,4.0,Low
+3,Bala,Chennai,150.0,,Low
+4,Kumar,Mumbai,-120.0,3.8,Low
+5,Ravi,Delhi,200.0,5.0,Low

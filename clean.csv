@@ -1,0 +1,6 @@
+id,driver_name,city,fare,rating
+1,Kumar,Chennai,100,4.5
+2,Arun,Mumbai,abc,4.0
+3,Bala,Chennai,150,
+4,Kumar,Mumbai,-120,3.8
+5,Ravi,Delhi,200,5.0

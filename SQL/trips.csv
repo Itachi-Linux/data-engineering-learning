@@ -1,0 +1,6 @@
+trip_id,driver_id,city,fare
+1,101,Chennai,500
+2,102,Bangalore,300
+3,103,Hyderabad,700
+4,101,Chennai,450
+5,104,Mumbai,600
